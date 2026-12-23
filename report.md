@@ -177,7 +177,7 @@ This is also a correction of the study's own starting point. The first version o
 
 1. **Small sample.** The current season is 26 games. The interval for added free throw attempts per 36 minutes runs from 1.6 to 4.8.
 2. **Unknown cause of the league's drop in drives.** The adjustment assumes that any change in counting affected every player and every kind of drive equally. That cannot be checked with public data.
-3. **Pass share could be affected too.** If the count now leaves out a particular type of drive, Flagg's share may have moved for that reason. The stable league average makes this less likely without excluding it.
+3. **Pass share could be affected too.** If the count now leaves out a particular type of drive, Flagg's share may have moved for that reason. There is a precedent: in 2024/25, when recorded drives per team jumped by 45%, the league's pass share also rose, from 37.7% to 48.1%. Between the last two seasons the league average was stable, which makes a general distortion less likely without excluding one that affects Flagg in particular.
 4. **Selected examples.** Philadelphia and Chicago were chosen because they are striking. Section 4.1 accounts for that selection only within this season.
 5. **No causes.** Teammates, coaching and defensive coverages also changed between seasons. The data describes what Flagg does, not why.
 6. **A flexible season comparison.** The permutation test treats games as interchangeable. A player's form drifts over time, so the true uncertainty is somewhat larger.
@@ -190,7 +190,7 @@ The project was built for **Unscored**, a sports-data page whose motto is "The s
 - **An idea that was dropped.** An early angle was that Flagg ranked in the NBA's top 10 for both drives and deflections. It is true per game but disappears per 36 minutes, because it partly reflects his playing time.
 - **A claim that was softened.** Flagg is nominally first in added free throw attempts, by about 0.01 over Curry. The article calls it a tie.
 
-The analysis and text were developed with AI assistance (Claude), under my editorial direction.
+Topic, editorial direction and final decisions by Alessandro Caravani. Research, code and drafting were done with AI assistance (Claude). The main result can be reproduced from the data and code in this repository.
 
 ## 8. Reproducibility
 
