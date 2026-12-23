@@ -86,6 +86,8 @@ The two games are a good illustration of his range. They are not evidence that h
 
 What did change is the average around which those games move. Flagg passed on 33.6% of drives as a rookie and passes on **45.4%** now. In 20,000 random shuffles of his games, no difference that large appeared. At his rookie rate, this season's 469 drives would have produced about 158 passes. He has made 213, roughly two more per game.
 
+The change does not rest on one unusual night. Without the game with his highest pass share (13 passes on 19 drives, on 10 December), the figure is still 44.4%. It is also spread over most of his games. He has gone above his rookie average of 33.6% in 19 of 26 games this season (73%), against 32 of 70 last season (46%).
+
 This is not a league trend. The NBA-wide pass share went from 43.9% to 44.4%. As a rookie Flagg passed out of drives much less than the average player, and he is now slightly above it. Among 39 players with at least 12 drives a game last season, his increase is the largest. With a cut-off of 10 drives he is third of 55, and with 8 he is fourth of 69.
 
 ### 4.2 His drives are flat, and that is misleading
@@ -190,7 +192,7 @@ The project was built for **Unscored**, a sports-data page whose motto is "The s
 - **An idea that was dropped.** An early angle was that Flagg ranked in the NBA's top 10 for both drives and deflections. It is true per game but disappears per 36 minutes, because it partly reflects his playing time.
 - **A claim that was softened.** Flagg is nominally first in added free throw attempts, by about 0.01 over Curry. The article calls it a tie.
 
-Topic, editorial direction and final decisions by Alessandro Caravani. Research, code and drafting were done with AI assistance (Claude). The main result can be reproduced from the data and code in this repository.
+Topic, editorial direction and final decisions by Alessandro Caravani, who also carried out the game-by-game checks in section 4.1. Research, code and drafting were done with AI assistance (Claude). The main result can be reproduced from the data and code in this repository.
 
 ## 8. Reproducibility
 

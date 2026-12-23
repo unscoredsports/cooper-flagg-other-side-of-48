@@ -54,6 +54,6 @@ This recomputes the pass share result from the data in this repository. The othe
 Written by **Alessandro Caravani** for **Unscored**, which tells sports stories through data. *The score is half the story.*
 Instagram: [@unscoredsports](https://www.instagram.com/unscoredsports/)
 
-Data through 19 December 2026. Sources: NBA.com and Basketball-Reference. This is an independent, non-commercial project, not affiliated with the NBA, the Dallas Mavericks or Cooper Flagg. Topic, editorial direction and final decisions by Alessandro Caravani. Research, code and drafting were done with AI assistance (Claude). The main result can be reproduced from the data and code in this repository.
+Data through 19 December 2026. Sources: NBA.com and Basketball-Reference. This is an independent, non-commercial project, not affiliated with the NBA, the Dallas Mavericks or Cooper Flagg. Topic, editorial direction and final decisions by Alessandro Caravani, who also carried out the game-by-game checks in section 4.1 of the report. Research, code and drafting were done with AI assistance (Claude). The main result can be reproduced from the data and code in this repository.
 
 © 2026 Alessandro Caravani · Unscored. You are welcome to quote the findings with credit and a link.

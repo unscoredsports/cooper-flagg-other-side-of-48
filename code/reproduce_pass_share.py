@@ -40,7 +40,11 @@ gap = abs(rate[chi] - rate[chi - 1])
 sim = rng.binomial(b.drives.values, share(b), (200_000, len(b))) / b.drives.values
 seasons_with_gap = (np.abs(np.diff(sim, axis=1)).max(1) >= gap - 1e-9).mean()
 
-# 4. League context
+# 4. Game-by-game checks: without the highest-share game, and games above the rookie average
+top = b.drop(index=int(np.argmax(rate)))
+above = {name: (int((x.drive_passes / x.drives > share(a)).sum()), len(x)) for name, x in ((ROOKIE, a), (SECOND, b))}
+
+# 5. League context
 lg = pd.read_csv(DATA / "league_drives_by_season.csv").set_index("season")
 per_game = lg.drives / lg.team_games
 lg_share = lg.drive_passes / lg.drives
@@ -49,5 +53,8 @@ print(f"Pass share, {ROOKIE}: {share(a):.1%}   {SECOND}: {share(b):.1%}")
 print(f"Change: {diff * 100:+.1f} points, 95% interval {low * 100:.1f} to {high * 100:.1f}")
 print(f"Shuffles with a difference this large: {hits} of 20,000")
 print(f"Philadelphia {rate[chi - 1]:.0%}, Chicago {rate[chi]:.0%}. Simulated seasons with a gap this wide: {seasons_with_gap:.0%}")
+print(f"{SECOND} without the game with the highest share: {share(top):.1%}")
+for name, (n, total) in above.items():
+    print(f"Games above the rookie average, {name}: {n} of {total} ({n / total:.0%})")
 print(f"League pass share: {lg_share[ROOKIE]:.1%} to {lg_share[SECOND]:.1%}")
 print(f"League drives per team per game: {per_game[ROOKIE]:.1f} to {per_game[SECOND]:.1f} ({per_game[SECOND] / per_game[ROOKIE] - 1:+.0%})")
