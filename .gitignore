@@ -1,0 +1,16 @@
+# macOS and Python leftovers
+.DS_Store
+__pycache__/
+*.pyc
+
+# Optional local fonts
+fonts/
+
+# Source tables that are not redistributed here (see data/README.md)
+data/flagg_gamelog_bref.csv
+data/league_players_2026-27_tracking.csv
+data/league_drive_passes_2025-26.csv
+
+# Player-level tables generated from them
+data/scatter_drives_deflections.csv
+data/rankings_summary.json
